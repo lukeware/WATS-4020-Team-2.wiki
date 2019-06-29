@@ -1,0 +1,12 @@
+Requirement Set Name: Image Requirements
+
+Description:
+
+In order to display, it must conform to the requirements for our images.
+
+Requirements
+
+Each page of the site must be a standalone HTML page.
+All links must be relative to the location of the current page because the site may be deployed in a subdirectory on the server.
+No includes or dynamic server-side scripts can be used.
+ Add a custom footer
