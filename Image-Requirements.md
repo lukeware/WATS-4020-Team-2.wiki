@@ -9,4 +9,4 @@ Requirements
 * Each Image must have an associated thumbnail.
 * Each Image must be clickable.
 * Images of poets should appear on main page.
-* Images on homepage will be 1900x1080.
+* Images on homepage will be 1900x1080. (adjustments can be made to properly proportion images*)
