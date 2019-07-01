@@ -1,6 +1,6 @@
 Requirement Set Name: Global Navigation Requirements
 
-Description: A navigation menu will be at the top the page. It will include links to the home page, an about page, and a drop-down menu with links to each poet's page. 
+Description: A navigation menu will be at the top the page. It will include links to the home page, an about page, and a drop-down menu with links to each poet's page. Each page will have the ability to link back to home or other menu items.
 
 Requirements
 
