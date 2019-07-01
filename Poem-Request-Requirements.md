@@ -4,7 +4,7 @@ Description: In order to access the core content of our website, poetry, we must
 
 Requirements
 * The user shall be able to request a poem by clicking on an associated labeled image
-* The user shall be able to search for poems by name
+* The user shall be able to search for poems by title
 * The user shall be able to search for poems by author
 * The user shall be able to search for poems by date of publication
 * Poems shall be displayed in a consistent format
