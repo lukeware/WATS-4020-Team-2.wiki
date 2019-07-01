@@ -7,6 +7,5 @@ Requirements
 * The user shall be able to search for poems by title
 * The user shall be able to search for poems by author
 * The user shall be able to search for poems by date of publication
-* Poems shall be displayed in a consistent format
 * Poem requests shall be retrieved from the server in a uniform format
 * User readable error reports will be generated on failed requests
