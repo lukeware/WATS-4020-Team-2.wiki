@@ -1,4 +1,4 @@
-**Story:** As a person with disability, I want to make web site accessible, so that everyone can use it.
+**Story:** As a person with disability, I want the web site to be accessible, so that everyone can use it.
 
 **Estimated Size:** 
 
