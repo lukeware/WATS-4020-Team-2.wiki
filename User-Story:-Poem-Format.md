@@ -1,6 +1,6 @@
 **Story:** As a user I want to view poetry formats so that I can read poems in a specific style.
 
-**Estimated Size:** size
+**Estimated Size:** Dj - Medium ,
 
 **Acceptance Criteria:**
 * I should be able to select a format from a list
