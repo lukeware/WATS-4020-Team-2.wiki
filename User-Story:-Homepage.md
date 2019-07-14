@@ -1,6 +1,6 @@
 Story: As a user, I want to see the purpose of the site, so I can decide if I should continue reading its content. 
 
-Estimated Size: size
+Estimated Size: Dj - Large ,
 
 Acceptance Criteria:
 
