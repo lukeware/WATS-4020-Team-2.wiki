@@ -1,6 +1,6 @@
 **Story:** As a person with disability, I want the web site to be accessible, so that everyone can use it.
 
-**Estimated Size:** 
+**Estimated Size:** Dj - large ,
 
 **Acceptance Criteria:**
 
