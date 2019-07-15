@@ -1,6 +1,6 @@
 **Story:** Allow users to create accounts to allow for poem saving for future reference.
 
-**Estimated Size:** Dj - Small , JM - Large
+**Estimated Size:** Dj - Small , JM - Large , AT - Medium
 
 **Acceptance Criteria:**
 
