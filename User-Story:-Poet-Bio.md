@@ -1,6 +1,6 @@
 **Story:** As a user I want to be able to read more about the poets on the site so that I can learn more about them and their work.
 
-**Estimated Size:** size
+**Estimated Size:** SM-Medium
 
 **Acceptance Criteria:**
 * A user can be redirected to a biography page from a poets work
