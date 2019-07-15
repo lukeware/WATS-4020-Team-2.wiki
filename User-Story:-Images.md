@@ -1,6 +1,6 @@
 Story: As a user, I want to see images from the poems I read, so I can get a better understanding of the poems meaning.
 
-Estimated Size: Dj - Medium, 
+Estimated Size: Dj - Medium, SM-small
 
 Acceptance Criteria:
 
