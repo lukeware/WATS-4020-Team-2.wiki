@@ -1,6 +1,6 @@
 **Story:** Those who visit our website should have a means to contact us.
 
-**Estimated Size:** Dj - Small ,
+**Estimated Size:** Dj - Small ,SM-medium
 
 **Acceptance Criteria:**
 
