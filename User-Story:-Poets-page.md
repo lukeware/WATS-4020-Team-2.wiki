@@ -1,6 +1,6 @@
 Story: As a user, I want to read information on the poet, to learn about the his/her life. 
 
-Estimated Size: AT - Medium
+Estimated Size: AT - Large
 
 Acceptance Criteria:
 
